@@ -1,13 +1,13 @@
 # Yaadscape Site Audit Report
 
-Generated: 2026-08-16T09:59:10.551Z
+Generated: 2026-08-17T02:45:09.843Z
 
 ## Summary
 
-- Valid product pages: **484**
+- Valid product pages: **894**
 - Customer-facing categories: **11**
-- Product pages updated: **484**
-- HTML pages checked: **502**
+- Product pages updated: **894**
+- HTML pages checked: **912**
 - Broken internal links remaining: **0**
 - Uncategorized products: **0**
 - Ambiguous category assignments: **0**
@@ -19,22 +19,25 @@ Generated: 2026-08-16T09:59:10.551Z
 - Pages exposing visible SKU/ASIN labels: **0**
 - Pages containing template/sample Amazon or Adidas rows: **0**
 - Product pages with verified double-encoding sequences remaining: **0**
-- Product pages with valid Product JSON-LD: **484**
+- Product pages with valid Product JSON-LD: **894**
+- Product pages with valid BreadcrumbList JSON-LD: **894**
+- Product pages with exactly four related products: **894**
 - Product JSON-LD parse errors: **0**
-- Product pages with an external Amazon Offer: **484**
-- Product pages meeting the name + priced Offer Product-snippet baseline: **484**
-- Product Offers with a positive price / INR currency: **484 / 484**
-- Product pages with schema category / mainEntityOfPage / Amazon sameAs: **484 / 484 / 484**
+- Product pages with an external Amazon Offer: **894**
+- Product pages meeting the name + priced Offer Product-snippet baseline: **894**
+- Product Offers with a positive price / INR currency: **894 / 894**
+- Product pages with schema category / mainEntityOfPage / Amazon sameAs: **894 / 894 / 894**
 - Product Offers declaring seller / availability: **0 / 0**
 - Product pages declaring aggregateRating / review: **0 / 0**
 - Product Offers declaring shippingDetails / hasMerchantReturnPolicy: **0 / 0**
-- Sitemap URLs: **498** (expected 498)
+- Sitemap URLs: **908** (expected 908)
+- Duplicate sitemap URLs / missing sitemap targets: **0 / 0**
 
 ## Issues found and fixed
 
 - Replaced malformed Amazon browse-node categories with a customer-facing Yaadscape taxonomy.
-- Fixed the broken site-wide `/products/` header target on all 484 product pages and removed stale sample-product links from browsing pages.
-- Rebuilt the homepage and all-products page from the 484 actual product pages, excluding the stale six-row sample dataset.
+- Fixed the broken site-wide `/products/` header target on all product pages and removed stale sample-product links from browsing pages.
+- Rebuilt the homepage and all-products page from the 894 actual product pages, excluding stale sample data.
 - Replaced unrelated neighbour-based recommendations with category-first, theme-scored related products.
 - Added linked breadcrumbs, category links, mobile navigation and a consistent footer to every product page.
 - Centralized styling and interaction logic in shared CSS and JavaScript assets.
