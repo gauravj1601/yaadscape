@@ -1,13 +1,13 @@
 # Yaadscape Site Audit Report
 
-Generated: 2026-08-17T02:45:09.843Z
+Generated: 2026-08-23T19:21:04.545Z
 
 ## Summary
 
 - Valid product pages: **894**
 - Customer-facing categories: **11**
 - Product pages updated: **894**
-- HTML pages checked: **912**
+- HTML pages checked: **924**
 - Broken internal links remaining: **0**
 - Uncategorized products: **0**
 - Ambiguous category assignments: **0**
@@ -22,6 +22,11 @@ Generated: 2026-08-17T02:45:09.843Z
 - Product pages with valid Product JSON-LD: **894**
 - Product pages with valid BreadcrumbList JSON-LD: **894**
 - Product pages with exactly four related products: **894**
+- Blog articles / blog index pages: **11 / 1**
+- Blog articles with valid BlogPosting / BreadcrumbList JSON-LD: **11 / 11**
+- Blog articles with exactly one H1: **11**
+- Duplicate blog title-tag / meta-description groups: **0 / 0**
+- Blog JSON-LD parse errors: **0**
 - Product JSON-LD parse errors: **0**
 - Product pages with an external Amazon Offer: **894**
 - Product pages meeting the name + priced Offer Product-snippet baseline: **894**
@@ -30,7 +35,7 @@ Generated: 2026-08-17T02:45:09.843Z
 - Product Offers declaring seller / availability: **0 / 0**
 - Product pages declaring aggregateRating / review: **0 / 0**
 - Product Offers declaring shippingDetails / hasMerchantReturnPolicy: **0 / 0**
-- Sitemap URLs: **908** (expected 908)
+- Sitemap URLs: **920** (expected 920)
 - Duplicate sitemap URLs / missing sitemap targets: **0 / 0**
 
 ## Issues found and fixed
@@ -42,6 +47,7 @@ Generated: 2026-08-17T02:45:09.843Z
 - Added linked breadcrumbs, category links, mobile navigation and a consistent footer to every product page.
 - Centralized styling and interaction logic in shared CSS and JavaScript assets.
 - Added unique canonical URLs, controlled SEO titles, meta descriptions, Open Graph metadata, Product JSON-LD and BreadcrumbList JSON-LD.
+- Added a reusable static blog index and article template with BlogPosting and BreadcrumbList JSON-LD, contextual product links and shared navigation.
 - Aligned Product JSON-LD with the product-snippet model for an external-checkout catalogue: retained Amazon-linked price Offers, added product identity/category context, and avoided unsupported merchant, stock, rating, review, shipping and returns claims.
 - Removed meaningless single-dot bullet rows and stripped duplicate checkmark glyphs while preserving product copy.
 - Replaced stale category pages with noindex redirects to the new category directory instead of deleting them.
