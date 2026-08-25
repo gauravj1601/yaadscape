@@ -1,22 +1,22 @@
 # Yaadscape Category Review
 
-Generated from 894 existing product HTML pages. Existing filenames and product URLs are unchanged.
+Generated from 1030 existing product HTML pages. Existing filenames and product URLs are unchanged.
 
 ## Proposed customer-facing categories
 
 | Category | Products |
 |---|---:|
-| Nature & Landscape Art | 196 |
-| Spiritual & Devotional Art | 407 |
+| Nature & Landscape Art | 221 |
+| Spiritual & Devotional Art | 414 |
 | Personalized Gifts | 78 |
-| Movies, TV & Music | 34 |
-| Kids & Animal Wall Art | 48 |
+| Movies, TV & Music | 39 |
+| Kids & Animal Wall Art | 60 |
 | Anime & Pop Culture | 30 |
-| Motivational & Quote Art | 18 |
-| Abstract & Modern Art | 30 |
-| Couple & Romantic Gifts | 12 |
+| Motivational & Quote Art | 101 |
+| Abstract & Modern Art | 32 |
+| Couple & Romantic Gifts | 13 |
 | Comedy, Food & Kitchen | 40 |
-| Frames & Home Décor | 1 |
+| Frames & Home Décor | 2 |
 
 ## Classification approach
 
