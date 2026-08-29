@@ -1,13 +1,13 @@
 # Yaadscape Site Audit Report
 
-Generated: 2026-08-29T03:58:19.289Z
+Generated: 2026-08-29T05:45:46.404Z
 
 ## Summary
 
 - Valid product pages: **1239**
 - Customer-facing categories: **11**
-- Product pages updated: **1239**
-- HTML pages checked: **1269**
+- Product pages updated: **0**
+- HTML pages checked: **1279**
 - Broken internal links remaining: **0**
 - Uncategorized products: **0**
 - Ambiguous category assignments: **0**
@@ -22,9 +22,9 @@ Generated: 2026-08-29T03:58:19.289Z
 - Product pages with valid Product JSON-LD: **1239**
 - Product pages with valid BreadcrumbList JSON-LD: **1239**
 - Product pages with exactly four related products: **1239**
-- Blog articles / blog index pages: **11 / 1**
-- Blog articles with valid BlogPosting / BreadcrumbList JSON-LD: **11 / 11**
-- Blog articles with exactly one H1: **11**
+- Blog articles / blog index pages: **21 / 1**
+- Blog articles with valid BlogPosting / BreadcrumbList JSON-LD: **21 / 21**
+- Blog articles with exactly one H1: **21**
 - Duplicate blog title-tag / meta-description groups: **0 / 0**
 - Blog JSON-LD parse errors: **0**
 - Product JSON-LD parse errors: **0**
@@ -35,7 +35,7 @@ Generated: 2026-08-29T03:58:19.289Z
 - Product Offers declaring seller / availability: **0 / 0**
 - Product pages declaring aggregateRating / review: **0 / 0**
 - Product Offers declaring shippingDetails / hasMerchantReturnPolicy: **0 / 0**
-- Sitemap URLs: **1265** (expected 1265)
+- Sitemap URLs: **1275** (expected 1275)
 - Duplicate sitemap URLs / missing sitemap targets: **0 / 0**
 
 ## Issues found and fixed
