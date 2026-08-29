@@ -1,13 +1,13 @@
 # Yaadscape Site Audit Report
 
-Generated: 2026-08-25T16:06:32.911Z
+Generated: 2026-08-29T03:58:19.289Z
 
 ## Summary
 
-- Valid product pages: **1030**
+- Valid product pages: **1239**
 - Customer-facing categories: **11**
-- Product pages updated: **1030**
-- HTML pages checked: **1060**
+- Product pages updated: **1239**
+- HTML pages checked: **1269**
 - Broken internal links remaining: **0**
 - Uncategorized products: **0**
 - Ambiguous category assignments: **0**
@@ -19,30 +19,30 @@ Generated: 2026-08-25T16:06:32.911Z
 - Pages exposing visible SKU/ASIN labels: **0**
 - Pages containing template/sample Amazon or Adidas rows: **0**
 - Product pages with verified double-encoding sequences remaining: **0**
-- Product pages with valid Product JSON-LD: **1030**
-- Product pages with valid BreadcrumbList JSON-LD: **1030**
-- Product pages with exactly four related products: **1030**
+- Product pages with valid Product JSON-LD: **1239**
+- Product pages with valid BreadcrumbList JSON-LD: **1239**
+- Product pages with exactly four related products: **1239**
 - Blog articles / blog index pages: **11 / 1**
 - Blog articles with valid BlogPosting / BreadcrumbList JSON-LD: **11 / 11**
 - Blog articles with exactly one H1: **11**
 - Duplicate blog title-tag / meta-description groups: **0 / 0**
 - Blog JSON-LD parse errors: **0**
 - Product JSON-LD parse errors: **0**
-- Product pages with an external Amazon Offer: **1030**
-- Product pages meeting the name + priced Offer Product-snippet baseline: **1030**
-- Product Offers with a positive price / INR currency: **1030 / 1030**
-- Product pages with schema category / mainEntityOfPage / Amazon sameAs: **1030 / 1030 / 1030**
+- Product pages with an external Amazon Offer: **1239**
+- Product pages meeting the name + priced Offer Product-snippet baseline: **1239**
+- Product Offers with a positive price / INR currency: **1239 / 1239**
+- Product pages with schema category / mainEntityOfPage / Amazon sameAs: **1239 / 1239 / 1239**
 - Product Offers declaring seller / availability: **0 / 0**
 - Product pages declaring aggregateRating / review: **0 / 0**
 - Product Offers declaring shippingDetails / hasMerchantReturnPolicy: **0 / 0**
-- Sitemap URLs: **1056** (expected 1056)
+- Sitemap URLs: **1265** (expected 1265)
 - Duplicate sitemap URLs / missing sitemap targets: **0 / 0**
 
 ## Issues found and fixed
 
 - Replaced malformed Amazon browse-node categories with a customer-facing Yaadscape taxonomy.
 - Fixed the broken site-wide `/products/` header target on all product pages and removed stale sample-product links from browsing pages.
-- Rebuilt the homepage and all-products page from the 1030 actual product pages, excluding stale sample data.
+- Rebuilt the homepage and all-products page from the 1239 actual product pages, excluding stale sample data.
 - Replaced unrelated neighbour-based recommendations with category-first, theme-scored related products.
 - Added linked breadcrumbs, category links, mobile navigation and a consistent footer to every product page.
 - Centralized styling and interaction logic in shared CSS and JavaScript assets.
