@@ -1,13 +1,13 @@
 # Yaadscape Site Audit Report
 
-Generated: 2026-08-29T05:45:46.404Z
+Generated: 2026-11-13T03:52:13.284Z
 
 ## Summary
 
 - Valid product pages: **1239**
 - Customer-facing categories: **11**
 - Product pages updated: **0**
-- HTML pages checked: **1279**
+- HTML pages checked: **1291**
 - Broken internal links remaining: **0**
 - Uncategorized products: **0**
 - Ambiguous category assignments: **0**
@@ -35,7 +35,7 @@ Generated: 2026-08-29T05:45:46.404Z
 - Product Offers declaring seller / availability: **0 / 0**
 - Product pages declaring aggregateRating / review: **0 / 0**
 - Product Offers declaring shippingDetails / hasMerchantReturnPolicy: **0 / 0**
-- Sitemap URLs: **1275** (expected 1275)
+- Sitemap URLs: **1287** (expected 1287)
 - Duplicate sitemap URLs / missing sitemap targets: **0 / 0**
 
 ## Issues found and fixed

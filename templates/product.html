@@ -10,7 +10,7 @@
       <h1 class="product-title">{{TITLE}}</h1>
       {{PRICE}}
       {{CHIPS}}
-      <a class="amazon-button" href="{{AMAZON_URL}}" target="_blank" rel="noopener noreferrer sponsored">View &amp; Buy on Amazon <span aria-hidden="true">→</span></a>
+      <a class="amazon-button" href="{{AMAZON_URL}}" target="_blank" rel="noopener noreferrer sponsored" data-amazon-product-click data-product-id="{{PRODUCT_ID}}" data-product-name="{{TITLE}}" data-product-category="{{CATEGORY}}">View &amp; Buy on Amazon <span aria-hidden="true">→</span></a>
       <p class="amazon-note">Secure purchase, payment and delivery are handled by Amazon India.<br>Price and availability may change on Amazon.</p>
     </div>
   </section>
@@ -28,5 +28,6 @@
 {{FOOTER}}
 <script src="/assets/js/catalog.js" defer></script>
 <script src="/assets/js/product.js" defer></script>
+<script src="/assets/js/analytics.js" defer></script>
 </body>
 </html>
